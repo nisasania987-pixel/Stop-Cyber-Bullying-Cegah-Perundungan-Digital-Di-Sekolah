@@ -1,0 +1,2 @@
+# Stop-Cyber-Bullying-Cegah-Perundungan-Digital-Di-Sekolah
+cyber bullying dapat menyebabkan korbn merasa takut, malu, kehilangan kepercayaan diri, bahkan terganggu belajarFitur website yang bisa dibuat: 1. Halaman pengertian cyberbullying. 2. Jenis-jenis cyberbullying. 3. Dampak cyberbullying bagi korban. 4. Cara mencegah cyberbullying. 5. Kuis edukasi sederhana 6. Formulir pengaduan atau laporan simulasi.
